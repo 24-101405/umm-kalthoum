@@ -1,0 +1,531 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#191916">
+    <meta name="description" content="An immersive digital tribute to Umm Kulthum, the Star of the East.">
+    <title>ليلة مع الست — A Night with Umm Kulthum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+</head>
+<body class="loading">
+
+    <div class="preloader" id="preloader" role="status" aria-label="Loading website">
+        <div class="preloader-inner">
+            <span class="preloader-edition">إذاعة القاهرة — Cairo Radio</span>
+            <div class="loader-record">
+                <div class="record-label">
+                    <span lang="ar">الست</span>
+                    <small>33 RPM</small>
+                </div>
+            </div>
+            <h2 lang="ar">لحظات ويبدأ الطرب</h2>
+            <p>THE CURTAIN IS ABOUT TO RISE</p>
+            <div class="loading-track">
+                <div id="loading-bar"></div>
+            </div>
+            <span id="loading-number">00%</span>
+        </div>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Home">
+            <span lang="ar">الست</span>
+            <small>THE ARCHIVE</small>
+        </a>
+
+        <nav id="navigation" aria-label="Main navigation">
+            <a href="#story">The Woman</a>
+            <a href="#collage">The Era</a>
+            <a href="#timeline">The Journey</a>
+            <a href="#music">The Music</a>
+        </nav>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <a class="header-edition" href="#legacy">
+            <span>CAIRO, EGYPT</span>
+            <span>EST. 20TH CENTURY</span>
+        </a>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-printline">
+                <span>THE EGYPTIAN MUSICAL ARCHIVE</span>
+                <span>العدد الأول</span>
+                <span>VOL. 01 — SPECIAL EDITION</span>
+            </div>
+
+            <div class="hero-composition">
+
+                <div class="hero-newspaper" aria-hidden="true"></div>
+                <div class="hero-sun" aria-hidden="true"></div>
+
+                <div class="hero-arabic" lang="ar" aria-hidden="true">
+                    أم<br>كلثوم
+                </div>
+
+                <div class="hero-record" aria-hidden="true">
+                    <div class="record-label">
+                        <span lang="ar">الطرب</span>
+                    </div>
+                </div>
+
+                <img class="hero-portrait" src="assets/images/hero.png" alt="Umm Kulthum performing on stage">
+
+                <div class="hero-caption">
+                    <span class="edition-label">A NIGHT WITH</span>
+                    <h1>UMM<br>KULTHUM<span>.</span></h1>
+                    <p lang="ar">كوكب الشرق</p>
+                </div>
+
+                <div class="hero-ticket">
+                    <span>ADMIT ONE</span>
+                    <strong lang="ar">ليلة مع الست</strong>
+                    <span>CAIRO · THURSDAY NIGHT</span>
+                    <div class="barcode"></div>
+                </div>
+
+                <img class="hero-microphone" src="assets/images/microphone.png" alt="">
+
+                <div class="hero-side-note">
+                    <span>01 / 06</span>
+                    <span>ONE VOICE. AN ENTIRE ERA.</span>
+                </div>
+
+                <div class="hero-stamp" lang="ar">
+                    صوت<br>مصر
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <p>A voice that belonged to no single generation.</p>
+                <a href="#story" class="scroll-link">
+                    DISCOVER HER STORY
+                    <span>↓</span>
+                </a>
+            </div>
+
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>كوكب الشرق ✦ THE STAR OF THE EAST ✦ سيدة الغناء العربي ✦ THE VOICE OF EGYPT ✦ </span>
+                <span>كوكب الشرق ✦ THE STAR OF THE EAST ✦ سيدة الغناء العربي ✦ THE VOICE OF EGYPT ✦ </span>
+            </div>
+        </div>
+
+        <section class="story section-padding" id="story">
+
+            <div class="section-index reveal">
+                <span>01</span>
+                <span>THE WOMAN BEHIND THE VOICE</span>
+            </div>
+
+            <div class="story-grid">
+
+                <div class="story-visual reveal">
+                    <div class="story-paper"></div>
+                    <figure class="young-photo">
+                        <img src="assets/images/young.jpg" alt="An early portrait of Umm Kulthum">
+                        <figcaption>FIG. 01 — BEFORE THE SPOTLIGHT</figcaption>
+                    </figure>
+                    <figure class="story-secondary">
+                        <img src="assets/images/cairo.jpg" alt="Historic Cairo">
+                    </figure>
+                    <div class="story-handwriting" lang="ar">
+                        من قرية صغيرة<br>إلى قلوب الملايين
+                    </div>
+                    <span class="story-year">1920s</span>
+                </div>
+
+                <div class="story-copy reveal">
+                    <span class="eyebrow">BEFORE SHE BECAME THE STAR</span>
+                    <h2>It began<br>with a <em>voice.</em></h2>
+                    <p class="arabic-subtitle" lang="ar">البداية</p>
+                    <p class="dropcap">Born Fatima Ibrahim El-Sayed El-Beltagy in the Egyptian village of Tamay El-Zahayra, Umm Kulthum grew up surrounded by religious recitation and traditional music.</p>
+                    <p>Her father, a village imam, recognized her extraordinary voice. She began performing at a young age before moving to Cairo in the early 1920s, where her musical career gradually transformed into a cultural phenomenon.</p>
+                    <p>Through discipline, intelligence and an unmistakable voice, she became one of the most influential singers in the history of Arabic music.</p>
+                    <a class="editorial-link" href="#timeline">FOLLOW HER JOURNEY <span>↗</span></a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="collage-section" id="collage">
+
+            <div class="collage-heading reveal">
+                <div class="section-index">
+                    <span>02</span>
+                    <span>THE ARTISTIC ARCHIVE</span>
+                </div>
+                <h2>When Cairo<br><em>stood still.</em></h2>
+                <span lang="ar">زمن الفن الجميل</span>
+            </div>
+
+            <div class="collage-board" id="collage-board">
+
+                <div class="collage-grid-paper"></div>
+
+                <div class="collage-newspaper">
+                    <img src="assets/images/newspaper.jpg" alt="Historic Egyptian newspaper">
+                </div>
+
+                <div class="collage-circle"></div>
+
+                <figure class="collage-concert collage-layer" data-depth="12">
+                    <img src="assets/images/concert.jpg" alt="Umm Kulthum during a concert">
+                    <figcaption>THE THURSDAY CONCERTS</figcaption>
+                </figure>
+
+                <figure class="collage-orchestra collage-layer" data-depth="18">
+                    <img src="assets/images/orchestra.jpg" alt="Umm Kulthum's musical ensemble">
+                    <figcaption>THE SOUND OF TARAB</figcaption>
+                </figure>
+
+                <div class="collage-word" lang="ar">طرب</div>
+
+                <div class="collage-vinyl collage-layer" data-depth="22">
+                    <div class="record-label">
+                        <span lang="ar">أم كلثوم</span>
+                    </div>
+                </div>
+
+                <img class="collage-portrait collage-layer" data-depth="8" src="assets/images/hero.png" alt="Cutout portrait of Umm Kulthum">
+
+                <img class="collage-handkerchief collage-layer" data-depth="25" src="assets/images/handkerchief.png" alt="A handkerchief, part of her signature stage appearance">
+
+                <div class="collage-ticket">
+                    <span>القاهرة</span>
+                    <strong>THURSDAY</strong>
+                    <span>LIVE IN CONCERT</span>
+                    <div class="ticket-divider"></div>
+                    <small>AN EVENING OF TARAB</small>
+                </div>
+
+                <div class="collage-sticker">
+                    <span>THE</span>
+                    <strong>GOLDEN</strong>
+                    <span>ERA</span>
+                </div>
+
+                <div class="collage-bottom-text">
+                    MUSIC WAS NEVER JUST MUSIC.
+                </div>
+
+            </div>
+
+            <div class="collage-footer">
+                <span>FIG. 02 — FRAGMENTS OF A GOLDEN ERA</span>
+                <p>Photographs, print, performance and memory — assembled into a portrait of an extraordinary cultural moment.</p>
+            </div>
+
+        </section>
+
+        <section class="timeline-section section-padding" id="timeline">
+
+            <div class="section-index reveal">
+                <span>03</span>
+                <span>THE JOURNEY</span>
+            </div>
+
+            <div class="timeline-heading reveal">
+                <h2>A life in<br><em>melodies.</em></h2>
+                <div>
+                    <p>From village performances to international stages.</p>
+                    <span lang="ar">رحلة لا تنتهي</span>
+                </div>
+            </div>
+
+            <div class="timeline-controls">
+                <span>EXPLORE THE YEARS</span>
+                <div>
+                    <button id="timeline-prev" aria-label="Previous timeline events">←</button>
+                    <button id="timeline-next" aria-label="Next timeline events">→</button>
+                </div>
+            </div>
+
+            <div class="timeline-track" id="timeline-track" tabindex="0" aria-label="Historical timeline">
+
+                <article class="timeline-event">
+                    <span class="timeline-number">01</span>
+                    <span class="timeline-year">1920s</span>
+                    <div class="timeline-image">
+                        <img src="assets/images/young.jpg" alt="Young Umm Kulthum">
+                    </div>
+                    <h3>The arrival in Cairo</h3>
+                    <p>She moved to the capital and began establishing herself in Egypt's musical scene.</p>
+                </article>
+
+               
+<article class="timeline-event radio-event">
+    <span class="timeline-number">02</span>
+    <span class="timeline-year">1934</span>
+
+    <div class="timeline-image radio-poster">
+
+        <span class="radio-edition">CAIRO RADIO / EST. 1934</span>
+
+        <div class="radio-sun"></div>
+
+        <div class="radio-waves" aria-hidden="true">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+        </div>
+
+        <div class="radio-headline" aria-hidden="true">
+            ON<br>AIR.
+        </div>
+
+        <img src="assets/images/microphone.png" alt="Vintage Egyptian radio microphone">
+
+        <div class="radio-arabic" lang="ar">
+            هنا القاهرة
+        </div>
+
+        <div class="radio-live">
+            <span>● LIVE</span>
+            <small>1934</small>
+        </div>
+
+        <span class="radio-caption">
+            THE VOICE THAT REACHED EVERY HOME
+        </span>
+
+    </div>
+
+    <h3>A voice on the radio</h3>
+
+    <p>She performed during the launch of Egyptian state radio, reaching listeners far beyond the concert hall.</p>
+</article>
+
+
+                <article class="timeline-event">
+                    <span class="timeline-number">03</span>
+                    <span class="timeline-year">1936</span>
+                    <div class="timeline-image">
+                        <img src="assets/images/portrait.jpg" alt="Umm Kulthum portrait">
+                    </div>
+                    <h3>From stage to cinema</h3>
+                    <p>She starred in Wedad, the first of six films in which she appeared.</p>
+                </article>
+
+                <article class="timeline-event">
+                    <span class="timeline-number">04</span>
+                    <span class="timeline-year">1964</span>
+                    <div class="timeline-image">
+                        <img src="assets/images/album-1.jpg" alt="Enta Omri record artwork">
+                    </div>
+                    <h3>Enta Omri</h3>
+                    <p>Her landmark collaboration with Mohamed Abdel Wahab produced one of her most celebrated songs.</p>
+                </article>
+
+                <article class="timeline-event">
+                    <span class="timeline-number">05</span>
+                    <span class="timeline-year">1967</span>
+                    <div class="timeline-image">
+                        <img src="assets/images/concert.jpg" alt="Umm Kulthum on stage">
+                    </div>
+                    <h3>Beyond borders</h3>
+                    <p>She performed at the Olympia in Paris and gave concerts to raise funds for Egypt following the 1967 war.</p>
+                </article>
+
+                <article class="timeline-event">
+                    <span class="timeline-number">06</span>
+                    <span class="timeline-year">1975</span>
+                    <div class="timeline-image">
+                        <img src="assets/images/newspaper.jpg" alt="Historical newspaper archive">
+                    </div>
+                    <h3>An immortal legacy</h3>
+                    <p>Her death marked the end of an era, but her recordings continued to inspire generations.</p>
+                </article>
+
+            </div>
+
+            <div class="timeline-progress">
+                <div id="timeline-progress-bar"></div>
+            </div>
+
+        </section>
+
+        <section class="music-section section-padding" id="music">
+
+            <div class="section-index reveal">
+                <span>04</span>
+                <span>THE RECORD COLLECTION</span>
+            </div>
+
+            <div class="music-heading reveal">
+                <h2>Timeless<br><em>classics.</em></h2>
+                <span lang="ar">روائع الست</span>
+            </div>
+
+            <div class="music-layout">
+
+                <div class="album-display reveal">
+                    <div class="album-vinyl" id="album-vinyl">
+                        <div class="record-label">
+                            <span lang="ar">الست</span>
+                        </div>
+                    </div>
+                    <div class="album-cover">
+                        <img id="album-image" src="assets/images/album-1.jpg" alt="Selected record artwork">
+                        <div class="album-cover-caption">
+                            <span>THE ARCHIVE COLLECTION</span>
+                            <strong id="album-title" lang="ar">إنت عمري</strong>
+                        </div>
+                    </div>
+                    <span class="album-catalogue">CAT. NO. <span id="album-number">001</span></span>
+                </div>
+
+                <div class="track-list reveal">
+
+                    <p class="track-list-label">SELECT A RECORD TO EXPLORE</p>
+
+                    <button class="track active" data-album="1" data-title="إنت عمري" data-year="1964" data-description="A landmark collaboration with composer Mohamed Abdel Wahab, bringing together two of Egypt's greatest musical figures." aria-pressed="true">
+                        <span class="track-number">01</span>
+                        <span class="track-name">
+                            <strong lang="ar">إنت عمري</strong>
+                            <small>Enta Omri</small>
+                        </span>
+                        <span>1964</span>
+                        <span class="track-arrow">↗</span>
+                    </button>
+
+                    <button class="track" data-album="2" data-title="الأطلال" data-year="1966" data-description="A celebrated musical interpretation of poetry by Ibrahim Nagi, composed by Riad Al Sunbati." aria-pressed="false">
+                        <span class="track-number">02</span>
+                        <span class="track-name">
+                            <strong lang="ar">الأطلال</strong>
+                            <small>Al Atlal</small>
+                        </span>
+                        <span>1966</span>
+                        <span class="track-arrow">↗</span>
+                    </button>
+
+                    <button class="track" data-album="3" data-title="ألف ليلة وليلة" data-year="1969" data-description="An expansive romantic composition by Baligh Hamdi with lyrics by Morsi Gamil Aziz." aria-pressed="false">
+                        <span class="track-number">03</span>
+                        <span class="track-name">
+                            <strong lang="ar">ألف ليلة وليلة</strong>
+                            <small>Alf Leila We Leila</small>
+                        </span>
+                        <span>1969</span>
+                        <span class="track-arrow">↗</span>
+                    </button>
+
+                    <button class="track" data-album="4" data-title="سيرة الحب" data-year="1964" data-description="A beloved composition by Baligh Hamdi that captures the emotional intensity of Arabic tarab." aria-pressed="false">
+                        <span class="track-number">04</span>
+                        <span class="track-name">
+                            <strong lang="ar">سيرة الحب</strong>
+                            <small>Seret El Hob</small>
+                        </span>
+                        <span>1964</span>
+                        <span class="track-arrow">↗</span>
+                    </button>
+
+                    <div class="album-description" aria-live="polite">
+                        <span id="album-year">1964</span>
+                        <p id="album-description">A landmark collaboration with composer Mohamed Abdel Wahab, bringing together two of Egypt's greatest musical figures.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="fact-section section-padding" id="legacy">
+
+            <div class="section-index reveal">
+                <span>05</span>
+                <span>DID YOU KNOW?</span>
+            </div>
+
+            <div class="fact-content reveal">
+                <span class="fact-arabic" lang="ar">الخميس</span>
+                <h2>Thursday<br>belonged<br>to <em>her.</em></h2>
+                <p>Her monthly Thursday concerts became a shared cultural ritual. Families across the Arab world gathered around their radios to listen to the voice of Umm Kulthum.</p>
+                <div class="fact-stamp">
+                    <span>ON AIR</span>
+                    <strong>●</strong>
+                    <span>CAIRO RADIO</span>
+                </div>
+            </div>
+
+            <img class="fact-portrait" src="assets/images/hero.png" alt="Umm Kulthum">
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+            <span>06 / THE LEGACY</span>
+            <a href="#home">BACK TO TOP ↑</a>
+        </div>
+
+        <div class="footer-title">
+            <span lang="ar">صوت لا يموت</span>
+            <h2>The voice<br>lives on.</h2>
+        </div>
+
+        <div class="footer-bottom">
+            <div>
+                <strong>ليلة مع الست</strong>
+                <p>An independent educational digital tribute.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#story">Her Story</a>
+                <a href="#collage">The Archive</a>
+                <a href="#music">The Music</a>
+                <a href="404.html">404</a>
+            </div>
+            <span>MADE IN EGYPT<br>© 2026</span>
+        </div>
+
+    </footer>
+
+    <audio id="background-audio" src="assets/audio/ambient.mp3" loop preload="none"></audio>
+
+    <div class="music-player" id="music-player">
+
+        <div class="player-disc">
+            <span></span>
+        </div>
+
+        <div class="player-info">
+            <strong lang="ar">إذاعة الست</strong>
+            <small id="audio-status" aria-live="polite">SOUND OFF</small>
+        </div>
+
+        <div class="sound-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+        </div>
+
+        <button id="audio-toggle" aria-label="Play background music" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z"></path>
+            </svg>
+        </button>
+
+    </div>
+
+</body>
+</html>
